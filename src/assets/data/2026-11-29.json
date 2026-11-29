@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Anthropic 否認 Claude 被訓練用於破壞工作",
+    "summary": [
+      "Anthropic 正積極回應外界指控，澄清其聊天機器人 Claude 並非被設計來破壞特定類型的工作。",
+      "公司強調 Claude 的訓練目標並非惡意干擾或破壞用戶的業務流程。"
+    ],
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  },
+  {
+    "title": "OpenAI 反訴 Apple 非法施壓供應商",
+    "summary": [
+      "在 Apple 於今年夏季對 OpenAI 提起訴訟後，OpenAI 已提出反訴。",
+      "OpenAI 指控 Apple 非法向供應商施壓，以阻礙或影響雙方合作關係。"
+    ],
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+  },
+  {
+    "title": "萬家福網購系統遭攻擊，會員及訂單資料恐外洩",
+    "summary": [
+      "萬家福委外廠商發現網購系統遭攻擊，初步調查顯示部分會員及訂單資料可能遭不當擷取。",
+      "公司已立即阻擋異常存取來源並強化系統安全防護，目前未發現信用卡或銀行帳戶等金融資料外洩。"
+    ],
+    "url": "https://www.ithome.com.tw/news/180866"
+  },
+  {
+    "title": "日本摩斯漢堡短時間內揭露 5 起涉及第三方的資安事件",
+    "summary": [
+      "日本摩斯食品服務公司在 10 月 23 日至 11 月 20 日期間，接連發布 5 起資安事件公告。",
+      "這些事件均涉及第三方服務或委外維運系統，顯示供應鏈資安風險日益增加。"
+    ],
+    "url": "https://www.ithome.com.tw/news/180862"
+  }
+]
