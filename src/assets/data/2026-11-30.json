@@ -1,0 +1,38 @@
+[
+  {
+    "title": "智慧隱形眼鏡與智慧繃帶：科技正貼近人體",
+    "summary": [
+      "兩家新創公司正在探索穿戴式技術的下一個前沿，將電子元件直接應用於人體。",
+      "技術應用範圍涵蓋智慧隱形眼鏡與智慧繃帶，旨在實現更緊密的人機結合。",
+      "此趨勢顯示穿戴式裝置正從外部佩戴轉向直接整合至皮膚與眼部等生物組織。"
+    ],
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+  },
+  {
+    "title": "AI 使用警示：切勿用於秘密錄製約會對象",
+    "summary": [
+      "一名對沖基金經理人因過度依賴 AI 優化戀愛追求過程，而秘密錄製約會對象。",
+      "此事件引發對 AI 技術濫用的關注，特別是在隱私與道德層面的風險。",
+      "文章強調無論如何使用 AI，都應避免侵犯他人隱私或進行未經同意的監控行為。"
+    ],
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+  },
+  {
+    "title": "Mandiant 示警 ASP.NET 防 CSRF 函式庫重大漏洞遭利用",
+    "summary": [
+      "Google 旗下資安團隊 Mandiant 揭露 Idunno.AntiCsrf 函式庫存在重大漏洞 CVE-2026-131914。",
+      "該漏洞 CVSS 4.0 評分高達 9.3 分，攻擊者可透過特製 HTTP POST 請求未經驗證執行任意程式碼。",
+      "漏洞允許駭客在 IIS 工作處理程序中遠端執行程式碼，且無需有效 CSRF 權杖。"
+    ],
+    "url": "https://www.ithome.com.tw/news/180893"
+  },
+  {
+    "title": "美國 CISA 警告 GeoServer 與 Drupal 漏洞遭積極利用",
+    "summary": [
+      "美國 CISA 更新已知遭利用漏洞名單（KEV），新增 3 個漏洞，其中 2 個影響 GeoServer，1 個影響 Drupal。",
+      "CISA 已掌握這些漏洞遭積極利用的證據，因此將其列入高風險名單。",
+      "美國聯邦機構被要求在 11 月 30 日前完成相關漏洞的修補工作。"
+    ],
+    "url": "https://www.ithome.com.tw/news/180891"
+  }
+]
