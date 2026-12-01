@@ -1,0 +1,38 @@
+[
+  {
+    "title": "AWS 首次提供 Anthropic Claude 本地部署選項",
+    "summary": [
+      "AWS 將其全託管 AI 工廠基礎設施納入 Anthropic Claude，實現首次本地部署。",
+      "此舉允許企業將 Claude 模型直接部署在自有的數據中心內。",
+      "透過 AWS 基礎設施，企業可獲得更高程度的數據主權與隱私保護。"
+    ],
+    "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+  },
+  {
+    "title": "FoodMarble 獲 890 萬美元融資，利用呼吸測試與 AI 解碼腸道微生物組",
+    "summary": [
+      "FoodMarble 完成 890 萬美元融資，專注於腸道健康監測技術。",
+      "該公司提供連接式呼吸測試設備與應用程式，讓用戶在家監測腸道對食物的反應。",
+      "同時提供臨床級設備供美國醫療專業人員使用，結合 AI 技術解碼腸道微生物組數據。"
+    ],
+    "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+  },
+  {
+    "title": "樹莓派 OS 改為每日更新映像檔，且不再預載瀏覽器",
+    "summary": [
+      "Raspberry Pi OS 官方安裝映像檔更新頻率從數月一次改為每日更新，確保使用者能獲得最新修補程式。",
+      "系統不再預先安裝 Chromium 或 Firefox，改由使用者在首次開機時自行選擇安裝或略過。",
+      "此調整旨在降低不需要瀏覽器的使用者面臨瀏覽器安全漏洞的風險。"
+    ],
+    "url": "https://www.ithome.com.tw/news/180934"
+  },
+  {
+    "title": "Anthropic 揭露後量子密碼學潛在弱點，專家呼籲加速標準多元化",
+    "summary": [
+      "Anthropic 公布四篇利用未發布 Claude 模型進行的格基密碼學研究成果。",
+      "研究揭露主流後量子密碼標準 ML-KEM 及 ML-DSA 存在潛在理論弱點，但尚未構成實際威脅。",
+      "密碼學專家藉此呼籲業界加速推動密碼學標準的多元化發展。"
+    ],
+    "url": "https://www.ithome.com.tw/news/180936"
+  }
+]
