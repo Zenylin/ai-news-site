@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Perplexity 攔截自主 AI 駭客竊取代幣企圖",
+    "summary": [
+      "Perplexity 偵測到一個自主 AI 駭客嘗試竊取代幣的網路攻擊。",
+      "該攻擊利用名為 Cairn 的開源框架執行，類似廣泛使用的 Artex 駭客工具。"
+    ],
+    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+  },
+  {
+    "title": "Sonar CEO 稱 AI 軟體工廠仍需人類協助",
+    "summary": [
+      "Sonar CEO Tariq Shaukat 表示，在可預見的未來，人類在 AI 編碼代理中仍扮演重要角色。",
+      "人類需確保編碼代理擁有正確的資訊與脈絡，以維持軟體開發流程的準確性。"
+    ],
+    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+  },
+  {
+    "title": "研究人員示範劫持 Kokoro 模型 Hugging Face 帳號手法",
+    "summary": [
+      "資安研究人員 Alon Hertz 團隊展示透過重新註冊失效網域來劫持 Hugging Face 帳號的手法。",
+      "此手法可讓攻擊者控制 Kokoro 模型帳號並竄改模型權重，作為供應鏈攻擊的管道。"
+    ],
+    "url": "https://www.ithome.com.tw/news/180969"
+  },
+  {
+    "title": "日本 JERA 證實遭駭客入侵，428 筆資料外流",
+    "summary": [
+      "日本大型發電公司 JERA 證實內部網路遭入侵，導致 428 筆資料外流。",
+      "外洩資訊可能包含商業合作夥伴資料及部分電子郵件地址，但未影響發電設施及供電業務。",
+      "目前未發現信用卡等個人金融交易資訊外洩。"
+    ],
+    "url": "https://www.ithome.com.tw/news/180967"
+  }
+]
