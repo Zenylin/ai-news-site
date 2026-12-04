@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Vibe-coding 新創轉向廣告驅動成長，但面臨垃圾訊息風險",
+    "summary": [
+      "Google 支持的 Emergent 與矽谷新創 Replit 正將 Google Ads 整合至其 AI 編碼平台，協助使用者吸引客戶。",
+      "此策略旨在透過廣告投放促進新創公司的業務增長。",
+      "然而，這種模式可能帶來垃圾訊息濫用的風險，引發業界關注。"
+    ],
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+  },
+  {
+    "title": "AI 關鍵指標尚未轉紅：GPU 租賃價格維持穩定",
+    "summary": [
+      "市場密切關注的 GPU 租賃價格目前保持穩定，未出現顯著波動。",
+      "計算力市場正在評估 Nvidia 的現狀及其對供應鏈的影響。",
+      "該指標尚未發出警訊，顯示 AI 基礎設施需求與供給目前仍處於平衡狀態。"
+    ],
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+  },
+  {
+    "title": "GitHub Actions 安全新制生效，公開儲存庫高權限 PR 工作流程須明確授權",
+    "summary": [
+      "GitHub 自 12 月 2 日起實施新安全政策，預設封鎖未設定事件政策的公開儲存庫中由 pull_request_target 觸發的工作流程。",
+      "此舉旨在防止外部提交的惡意程式碼在高權限環境中執行，降低機密外洩與供應鏈攻擊風險。",
+      "儲存庫管理者仍可透過明確設定政策來允許特定工作流程執行。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181006"
+  },
+  {
+    "title": "Meta 資安團隊揭露 iPhone 麥克風權限漏洞，遭拒絕仍可錄音",
+    "summary": [
+      "Meta Red Team X 揭露已修補的 iOS 漏洞 CVE-2026-65339，攻擊者可利用已安裝 App 在用戶拒絕麥克風權限後仍錄製音訊。",
+      "早期受測版本中，該漏洞甚至不會觸發橘色麥克風指示燈，系統紀錄也將錄音行為錯誤歸因於 Apple 音訊服務。",
+      "此漏洞突顯了行動裝置隱私保護機制在特定情境下的潛在盲點。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181007"
+  }
+]
