@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Nvidia 在 SEC 文件中指責高層管理問題，黃仁勳調查持續進行",
+    "summary": [
+      "Nvidia 解釋其季度報告延遲提交的原因，指出公司存在「高層基調」（tone at the top）問題。",
+      "該文件是在針對執行長黃仁勳的調查持續期間提交的。",
+      "公司將報告延遲歸咎於內部管理層的問題，而非單純的行政疏失。"
+    ],
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+    "title": "OpenAI 年化營收據報維持在 500 億美元水平",
+    "summary": [
+      "OpenAI 的年化營收據報導穩定在 500 億美元左右。",
+      "公司表示上季度營收停滯，且其兩款新前沿模型出現計費問題。",
+      "廣告營收可能正在改善，成為潛在的增長點。"
+    ],
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+    "title": "Mistral 推出 Crashtral 模型，以碰撞模擬降低新車型資料需求",
+    "summary": [
+      "法國 AI 公司 Mistral 發表首款物理模擬基礎模型 Mistral Crash Dynamics（Crashtral）。",
+      "該模型利用逾 4 萬次汽車碰撞模擬訓練，可在數秒內預測車輛正面碰撞時的結構變形。",
+      "Crashtral 能跨車型學習物理特性，減少新車型微調所需的模擬資料，預計 2027 年 1 月開放權重。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181042"
+  },
+  {
+    "title": "英特爾宣布 AI 加速器轉向封裝級運算，挑戰 40 倍光罩尺寸技術",
+    "summary": [
+      "英特爾指出 AI 加速器發展重點已從單一晶片轉向單一封裝內整合更多運算、記憶體及 I/O 晶片。",
+      "公司宣布 9 倍光罩尺寸的 EMIB-T 封裝已開始初期生產，預計 2027 年擴大產能。",
+      "英特爾未來將致力於開發超過 40 倍光罩尺寸的超大型封裝技術，以提升晶片間資料傳輸效率。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181044"
+  }
+]
