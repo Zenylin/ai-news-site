@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Vibe-coding 新創 Anything 關閉 AI 應用建構器，估值達 1 億美元僅一年",
+    "summary": [
+      "新創公司 Anything 宣布關閉其 AI 應用建構服務。",
+      "該公司建議現有客戶遷移至競爭對手 Replit。",
+      "此舉發生在該公司估值達到 1 億美元僅一年之後。"
+    ],
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  },
+  {
+    "title": "SNL 諷刺 Jensen Huang 參議院聽證會中的「兩黨一致批評」",
+    "summary": [
+      "喜劇節目 SNL 對 Jensen Huang 的參議院聽證會進行諷刺。",
+      "節目內容聚焦於兩黨對其一致批評的現象。",
+      "此諷刺被視為對當前科技與政治互動趨勢的必然反應。"
+    ],
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+  },
+  {
+    "title": "以太坊基金會示警零知識證明恐遭偽造，籲 Tornado Cash 使用者提領資產",
+    "summary": [
+      "以太坊基金會指出 BN254 橢圓曲線安全性不足，零知識證明可能被偽造。",
+      "建議 Tornado Cash 使用者在數周內提領資產至自管錢包以降低風險。",
+      "採用 BN254 的 L2 網路及跨鏈橋應重新檢視防護措施，以太坊主網資產不受影響。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181067"
+  },
+  {
+    "title": "ArtexPot 蜜罐工具利用 ARTEX 漏洞，反向入侵惡意 AI 代理環境",
+    "summary": [
+      "資安業者 NebuSec 發布開源蜜罐工具 ArtexPot。",
+      "該工具利用 AI 滲透測試框架 ARTEX 的設計弱點進行反制。",
+      "當攻擊性 AI 代理觸發特定條件時，ArtexPot 可反向駭入其執行環境並執行程式碼。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181064"
+  }
+]
