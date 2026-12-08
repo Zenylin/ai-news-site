@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Instinct 與 DoorDash 合作推出 AI 代理主導的外送服務",
+    "summary": [
+      "Instinct 與 DoorDash 建立合作關係，旨在將自動化技術應用於食物外送領域。",
+      "該合作允許 AI 代理自動執行下單流程，例如自動訂購食物。",
+      "此舉標誌著外送服務在自動化與智慧化方面邁向新階段。"
+    ],
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+  },
+  {
+    "title": "Nvidia 與北京監管機構的密約助中國 AI 實驗室趕上進度",
+    "summary": [
+      "DeepSeek 透露其於 2024 年訓練前沿大型語言模型時，使用了受 Nvidia 與中國政府密約規範的技術。",
+      "該密約涉及 Nvidia 與北京監管機構之間的協議，允許特定技術流向中國 AI 實驗室。",
+      "此事件顯示 Nvidia 的商業策略與地緣政治因素對中國 AI 發展速度產生關鍵影響。"
+    ],
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+  },
+  {
+    "title": "SAP 發布 12 月例行更新，修補兩個滿分重大漏洞",
+    "summary": [
+      "SAP 於 12 月 8 日發布 2026 年 12 月例行安全更新（Security Patch Day）。",
+      "本次更新共發布 34 則公告，其中兩則於 GitHub 發布，並更新 4 則既有公告內容。",
+      "更新內容包含修補兩個評分滿分的重大安全漏洞。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181120"
+  },
+  {
+    "title": "韓國 NHN Cloud 遭駭波及 PAYCO，逾 600 萬會員資料外洩",
+    "summary": [
+      "韓國 NHN 集團旗下電子支付服務 PAYCO 揭露，因基礎設施遭駭導致逾 600 萬會員資料外洩。",
+      "事件根源為日前 NHN Cloud 遭受駭客攻擊，影響範圍持續擴大。",
+      "NHN 集團證實資料外洩與 Cloud 遭駭有關，目前仍在調查是否有其他客戶受害。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181119"
+  }
+]
