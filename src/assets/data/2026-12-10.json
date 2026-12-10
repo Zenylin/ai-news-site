@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Palantir 前員工創辦的 Conduct 估值達 13.5 億美元，押注 AI 編碼工具未涵蓋的企業軟體現代化",
+    "summary": [
+      "由 Palantir 前員工創辦的 Conduct 在不到六個月內估值飆升 4.5 倍，達到 13.5 億美元。",
+      "投資者看好該公司在企業級 AI 驅動軟體現代化領域的潛力。",
+      "Conduct 的策略聚焦於解決現有 AI 編碼工具未能滿足的企業需求。"
+    ],
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+  },
+  {
+    "title": "Nothing 執行長 Carl Pei：在 AI 穿戴裝置市場僅定位為挑戰者，內部流程尚未完全 AI 原生化",
+    "summary": [
+      "Nothing 執行長 Carl Pei 表示，公司目前在 AI 穿戴裝置市場僅視為挑戰者，而非領導者。",
+      "Pei 承認 Nothing 在內部流程上尚未成為真正的 AI 原生物業。",
+      "公司計畫加速轉型，以提升在 AI 領域的競爭力與發展速度。"
+    ],
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+  },
+  {
+    "title": "ChatGPT 網頁版發生服務異常，影響多項功能，OpenAI 已修復但未說明原因",
+    "summary": [
+      "OpenAI 旗下 ChatGPT 網頁版於 12 月 10 日下午發生服務異常，部分使用者無法存取歷史對話。",
+      "故障影響範圍包括個人 AI 代理人 Dots、ChatGPT Work 及程式開發服務 Codex Web。",
+      "OpenAI 於臺灣時間晚間 6 時 40 分宣布問題已解決，但尚未對外公布具體故障原因。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181213"
+  },
+  {
+    "title": "衛福部揭露醫療資安韌性 4 大布局，目標醫院遭駭停機 4 週仍能持續營運",
+    "summary": [
+      "衛福部規劃在北、中、南、東設立 4 大資安韌性中心，並建立區域聯合監控機制及國家級資安日誌資料湖。",
+      "借鏡美國經驗，訂定基礎與進階各 10 項資安防護目標，並透過 3 大指引及演習強化全院應變能力。",
+      "強調醫院需具備在資訊系統停擺長達 4 週的情況下，仍能維持醫療服務的能力，並規劃院內資安人才培訓與證照機制。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181212"
+  }
+]
