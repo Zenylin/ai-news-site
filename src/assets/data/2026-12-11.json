@@ -1,0 +1,36 @@
+[
+  {
+    "title": "AI 代理 Instinct 搶在 WhatsApp 下架前推出獨立應用程式",
+    "summary": [
+      "AI 代理 Instinct 因應即將從 WhatsApp 移除，提前推出專屬的獨立應用程式。",
+      "Instinct 並非唯一受影響的 AI 代理，Twin 等其他新創公司也面臨同樣的移除壓力。"
+    ],
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+  },
+  {
+    "title": "Nvidia 股價回吐黃仁勳效應帶來的全部漲幅",
+    "summary": [
+      "Nvidia 執行長黃仁勳於 11 月 23 日獲得英雄式歡迎，當時股價大幅上漲。",
+      "不到三週後，Nvidia 股價已幾乎完全回吐該事件帶來的所有漲幅。"
+    ],
+    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  },
+  {
+    "title": "微軟 MAI Code 2.1 模型評測成績翻倍，程式代理指標追平 GPT-6.2 Astra",
+    "summary": [
+      "微軟自研模型 MAI Code 2.1 在程式開發代理人指數取得 53 分，與 OpenAI GPT-6.2 Astra 最高推理強度表現相同。",
+      "相比前一版模型，MAI Code 2.1 的評測成績翻倍，顯示效能顯著提升。",
+      "依優惠價格估算，該模型平均每項任務費用約為 GPT-6.2 Astra 的十分之一，具備成本優勢。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181250"
+  },
+  {
+    "title": "國科會臺南新資料中心鎖定 PUE 1.25 以下，預計 2029 年啟用",
+    "summary": [
+      "國科會於 12 月 11 日在臺南沙崙舉行「智慧創新算力中心」動土典禮，預計 2029 年啟用。",
+      "該中心旨在擴充國內 AI 與高效能運算資源，由國研院國網中心負責建置。",
+      "設計目標為電力使用效率指標（PUE）不超過 1.25，並朝綠建築及智慧建築雙鑽石級標準規劃。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181248"
+  }
+]
