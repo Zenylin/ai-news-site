@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Zoox 共同創辦人最新項目：變形配送機器人",
+    "summary": [
+      "Hyprlabs 由 Zoox 共同創辦人 Tim Kentley-Klay 共同創立，專注於開發變形配送機器人。",
+      "該公司承諾採用消除客戶配送費用的商業模式。"
+    ],
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+  },
+  {
+    "title": "SpaceX 為資料中心建造 64 英尺圍牆，能否解決噪音投訴？",
+    "summary": [
+      "SpaceX 的 Colossus 資料中心因噪音問題成為訴訟目標。",
+      "公司正建造高 64 英尺的圍牆，試圖緩解噪音干擾並回應居民投訴。"
+    ],
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+  },
+  {
+    "title": "微軟 MAI Code 2.1 評測成績翻倍，程式代理指標追平 GPT-6.2 Astra",
+    "summary": [
+      "微軟自研模型 MAI Code 2.1 在程式開發代理人指數取得 53 分，與 OpenAI GPT-6.2 Astra 相同。",
+      "相比前代模型，MAI Code 2.1 的終端機評測成績翻倍。",
+      "依優惠價格估算，其平均每項任務費用約為 GPT-6.2 Astra 的十分之一。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181250"
+  },
+  {
+    "title": "國科會臺南新資料中心鎖定 PUE 1.25 以下，預計 2029 年啟用",
+    "summary": [
+      "國科會於 12 月 11 日在臺南沙崙舉行「智慧創新算力中心」動土典禮，預計 2029 年啟用。",
+      "該中心旨在擴充國內 AI 與高效能運算資源，由國研院國網中心負責建置。",
+      "設計目標為電力使用效率指標（PUE）不超過 1.25，並朝綠建築及智慧建築雙鑽石級標準規劃。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181248"
+  }
+]
