@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Google 據傳暫停與數據標註新創 Mercor 的合作",
+    "summary": [
+      "Google 可能已暫停與數據標註新創公司 Mercor 的合作關係。",
+      "此舉表面上與 Mercor 在中國的業務所面臨的指控無關。"
+    ],
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+  },
+  {
+    "title": "前 OpenAI 與 Anthropic 安全專家呼籲立法限制前僱主",
+    "summary": [
+      "前 OpenAI 和 Anthropic 的安全部門員工正遊說立法者，要求制定法律以減緩前沿 AI 的發展速度。",
+      "這些前員工指出，實驗室內的競爭壓力已損害了確保 AI 安全的努力。"
+    ],
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+  },
+  {
+    "title": "安碁資訊推出 AI 紅隊安全評估與輔助演練服務",
+    "summary": [
+      "安碁資訊擴大資安檢測布局，推出 AI 紅隊安全評估及 AI 輔助進階紅隊演練服務。",
+      "隨著 AI 能力普及，全球資安態勢變得更險峻，促使廠商從被動防護轉向主動利用 AI 縮小攻擊面。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181251"
+  },
+  {
+    "title": "臺灣啟動碳排放交易試行平臺，2027 年展開模擬拍賣",
+    "summary": [
+      "環境部宣布啟動總量管制排放交易（ETS）試行計畫，與臺灣碳權交易所及歐洲能源交易所合作建置試行平臺。",
+      "試行計畫將於 2027 至 2028 年進行，初估涵蓋 19 家企業集團、36 家公司及約 127 座工廠。",
+      "試行期間的拍賣及交易僅為模擬，不涉及實際金流收付。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181260"
+  }
+]
