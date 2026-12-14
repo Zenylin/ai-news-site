@@ -1,0 +1,38 @@
+[
+  {
+    "title": "蘋果2027年迎iPhone 20週年，傳將推智慧眼鏡與多款新機",
+    "summary": [
+      "蘋果預計在2027年慶祝iPhone推出20週年，屆時將發布一系列新產品。",
+      "報導指出，蘋果可能在此期間推出智慧眼鏡產品。",
+      "除了智慧眼鏡外，蘋果還計劃發布多款新型號的iPhone。"
+    ],
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+  },
+  {
+    "title": "Claude用戶最大訴求為AI安全，Anthropic展開大規模調查",
+    "summary": [
+      "Anthropic針對近49萬名Claude及Claude Code用戶進行調查，了解AI對其生活的影響。",
+      "調查結果顯示，用戶對公司最大的期望是加強AI安全性。",
+      "此調查旨在收集用戶反饋，以指導Anthropic未來的產品發展方向。"
+    ],
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+  },
+  {
+    "title": "資安院籲企業年底資安大掃除，建議策略左移縮減攻擊面",
+    "summary": [
+      "因應駭客大量使用AI工具進行掃描與攻擊，資安院呼籲企業加強資安防護。",
+      "建議企業將資安策略「向左移」，從源頭減少弱點並縮減對外攻擊面。",
+      "強調需加快漏洞修補速度，並展開年底資安大掃除以應對威脅。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181294"
+  },
+  {
+    "title": "資安院示範AI挖掘API弱點，鼓勵企業善用開發工具主動防禦",
+    "summary": [
+      "資安院揭露利用AI挖掘及修補API弱點的實戰經驗，示範企業落實之道。",
+      "呼籲企業從被動修補漏洞轉向主動挖掘自身軟體系統漏洞。",
+      "建議民間企業善用如Claude Code等日常AI開發工具，協助進行漏洞挖掘工作。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181282"
+  }
+]
