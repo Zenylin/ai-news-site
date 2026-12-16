@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Meta 強迫 Instinct 下架 WhatsApp 後，將 Muse 應用帶入印度市場",
+    "summary": [
+      "Meta 在迫使競爭對手 Instinct 從 WhatsApp 平台下架後，正式將 Muse 應用引入印度市場。",
+      "Muse 應用在印度發布初期將僅限於 iOS 平台使用。"
+    ],
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+  },
+  {
+    "title": "Allstate 承認大規模技術中斷係由 AI 驅動的网络攻擊所致",
+    "summary": [
+      "保險巨頭 Allstate 最終承認其近期發生的大規模技術中斷是由 AI 驅動的网络攻擊引起。",
+      "公司表示目前仍在調查事件的範圍與影響，但堅稱不預期此事件會造成重大的財務損失。"
+    ],
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+  },
+  {
+    "title": "歐盟研議 AI 代理人共通身分驗證機制，為政府數位服務做好迎接 AI 代理人的準備",
+    "summary": [
+      "歐洲互通性委員會公布第五次會議成果，認可新版歐洲互通性框架（EIF）。",
+      "提出公部門大規模導入 AI 的發展方向，重點在於讓政府數位服務能識別並驗證 AI 代理人身分。",
+      "研議建立歐洲共通的 AI 代理人身分驗證機制，以應對 AI 代理人代表民眾及企業執行任務的趨勢。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181402"
+  },
+  {
+    "title": "北美擬強化電力產業供應鏈資安規範，設備部署後仍須定期評估風險",
+    "summary": [
+      "北美電力可靠度組織（NERC）正修訂相關資安規範，以強化電力產業的供應鏈資安防護。",
+      "擬擴大供應鏈資安管理的適用範圍，並有意將風險管理要求從採購階段延伸至產品及服務部署後。",
+      "強調設備部署後仍需定期評估風險，確保長期安全性。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181401"
+  }
+]
