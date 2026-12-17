@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Meta Muse 代理新增影像與影片生成功能，節慶期間恐湧現大量 AI 內容",
+    "summary": [
+      "Meta 的 Muse 代理現在可以生成影像和影片。",
+      "用戶可以透過 Meta 旗下的各種社交媒體應用分享這些生成的內容。",
+      "此功能更新預示著在節慶期間，平台上將出現更多由 AI 生成的內容。"
+    ],
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+  },
+  {
+    "title": "前 AI 研究員指控 OpenAI 與 Anthropic 為保持競爭力而降低安全標準",
+    "summary": [
+      "前 OpenAI 和 Anthropic 研究員透過宣誓聲明提出指控。",
+      "指控內容指出商業壓力、員工財務激勵及激烈競爭可能削弱了公司自我監管 AI 安全實踐的能力。",
+      "這些聲明引發了外界對兩家公司是否為競爭而妥協安全標準的質疑。"
+    ],
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  },
+  {
+    "title": "宏碁資訊代管售票系統個資外洩，瑞奧服務後臺遭外部攻擊",
+    "summary": [
+      "宏碁資訊（6811）與科科科技-KY（6950）分別於 12 月 16 日晚間揭露資安事件。",
+      "宏碁資訊代管的售票系統發生個人資料外洩事件。",
+      "瑞奧的服務後臺遭到外部攻擊。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181423"
+  },
+  {
+    "title": "Google 發布首款全雙工模型 Gemini Live Duplex 1，支援同步看、聽、講",
+    "summary": [
+      "Google 於 12 月 16 日發布首個全雙工（full-duplex）模型 Gemini Live Duplex 1。",
+      "該模型具備同時看、聽、講的能力，能與使用者進行流暢無礙的互動。",
+      "Google 同時推出了面向全球市場的語音對話模型 Gemini Live 1。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181422"
+  }
+]
