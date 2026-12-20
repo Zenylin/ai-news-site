@@ -1,0 +1,34 @@
+[
+  {
+    "title": "FAA 內部人士揭露：AI 系統倉促導入令空管人員困惑與挫折",
+    "summary": [
+      "美國聯邦航空管理局（FAA）一名空管人員指出，AI 工具 SMART 系統的倉促整合導致同事們感到困惑與挫折。",
+      "該舉報者批評此項技術導入過程缺乏充分準備，影響了空管人員的工作狀態與效率。"
+    ],
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+  },
+  {
+    "title": "Anthropic 限制 AI 研究引發爭議：出於安全考量還是打擊競爭對手？",
+    "summary": [
+      "Anthropic 對 AI 研究的限制措施引發外界質疑，批評者認為其目的可能是為了「削弱」競爭對手的實力。",
+      "Anthropic 官方回應表示，預期這種做法會不受欢迎，但強調其決策基於安全考量。"
+    ],
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+  },
+  {
+    "title": "安碁資訊解析 AI 紅隊演練如何提升資安檢測能力",
+    "summary": [
+      "安碁資訊推出進階紅隊演練暨 AI 紅隊安全評估服務，以應對當前 AI 應用面臨的風險。",
+      "公司分析 AI 驅動攻擊的發展趨勢，並說明 AI 紅隊演練能有效解決傳統資安檢測的盲點。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181489"
+  },
+  {
+    "title": "MITRE 公布 2026 年 CWE Top 25：首度納入漏洞利用指標影響排名",
+    "summary": [
+      "MITRE 於 12 月 16 日公布 2026 年最危險軟體弱點前 25 名，分析數據規模較去年增加一倍以上。",
+      "此次排名首度將漏洞實際遭利用情況（KEV）及遭利用可能性（EPSS）納入評分，導致多項弱點排名出現顯著變化。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181487"
+  }
+]
