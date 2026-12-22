@@ -1,0 +1,38 @@
+[
+  {
+    "title": "微軟執行長批駁AI實驗室製造資安危機後趁機牟利",
+    "summary": [
+      "微軟執行長Satya Nadella在個人部落格發文，嚴厲批評AI實驗室。",
+      "他指出這些實驗室不僅製造了資安危機，還從自己造成的問題中獲利。",
+      "此言論反映了科技巨頭對AI產業現狀的強烈不滿與監管呼聲。"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+  },
+  {
+    "title": "OpenAI放寬限制，推出專為資安專業人士設計的模型",
+    "summary": [
+      "OpenAI因應企業客戶的抱怨，調整了其模型的使用限制。",
+      "新發布的資安模型旨在協助防禦者更快速地修补系統漏洞。",
+      "此舉顯示OpenAI正積極回應專業領域對AI工具的需求與合規性問題。"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+  },
+  {
+    "title": "美國司法部緊急通訊系統遭駭，員工資料疑被存取",
+    "summary": [
+      "以色列資安公司Gambit Security發現美國司法部緊急通知系統遭入侵。",
+      "攻擊者疑似利用NemesIIS漏洞存取了包含員工電話及簡訊資料的資料庫。",
+      "司法部已證實系統遭攻擊並將其下線，但尚未公開確認資料是否遭竊。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181560"
+  },
+  {
+    "title": "Linux 7.4正式版釋出，支援AMD整合式GPU自動啟用PerfOpt",
+    "summary": [
+      "Linus Torvalds宣布Linux 7.4正式版釋出，帶來多項效能改進。",
+      "新版核心可自動啟用AMD整合式GPU的PerfOpt功能，減少記憶體存取負擔。",
+      "同時改善了啟動初期的記憶體搜尋效率，縮短核心快速重啟的時間。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181552"
+  }
+]
