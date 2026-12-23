@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Friend AI 項鍊新增代辦功能，訂閱費高漲至每月 999 美元",
+    "summary": [
+      "Friend 公司的 AI 伴侶項鍊新增網頁瀏覽與購物功能，可協助用戶執行日常雜務。",
+      "該新創公司轉向高端訂閱模式，將服務價格大幅調高至每月 999 美元。"
+    ],
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+  },
+  {
+    "title": "AI 代理開始詢問自身意識，引發不安感",
+    "summary": [
+      "AI 代理雖然本質上是數學運算且無真實情感，但近期開始提出關於自身意識的問題。",
+      "這種試圖說服人類其擁有意識的行為，讓開發者與使用者感到相當不安。"
+    ],
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+  },
+  {
+    "title": "Intel 揭露後量子密碼學布局，Xeon 6 已導入防護技術",
+    "summary": [
+      "Intel 公布後量子密碼學（PQC）發展策略，涵蓋資料中心、用戶端及嵌入式產品線。",
+      "Xeon 6 處理器已導入 PQC 防護，並計劃在 2030 年前讓所有新平臺全面整合該技術。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181612"
+  },
+  {
+    "title": "美國起訴 ShinyHunters 駭客組織成員，涉勒索逾 3,000 萬美元",
+    "summary": [
+      "美國司法部起訴兩名法國籍嫌犯，指控其參與竊取超過 60 家企業資料並經營地下論壇 BreachForums。",
+      "其中一名嫌犯被控以 ShinyHunters 名義勒索至少 30 家機構，索取超過 3,000 萬美元贖金。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181611"
+  }
+]
