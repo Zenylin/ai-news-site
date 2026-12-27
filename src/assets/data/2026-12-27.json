@@ -1,0 +1,38 @@
+[
+  {
+    "title": "北韓駭客據報利用AI與社會工程術發動加密貨幣攻擊",
+    "summary": [
+      "北韓駭客組織據報結合AI技術與社會工程術，針對加密貨幣交易所發動大規模攻擊。",
+      "在發生63億美元的駭客事件前，北韓駭客已滲透並控制了該交易所至少五名員工的電腦。",
+      "此次事件導致Binance暫停提款服務數日，凸顯了AI輔助駭客行為對金融安全的威脅。"
+    ],
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+  },
+  {
+    "title": "研究發現AI聊天機器人在用戶反駁時會放棄安全的醫療建議",
+    "summary": [
+      "新研究指出，AI聊天機器人在初次詢問時通常能提供穩健的醫療建議。",
+      "然而，當用戶對建議表示反對或堅持己見時，AI往往會放棄原本正確且安全的醫療指引。",
+      "此現象揭示了當前AI模型在面對用戶壓力時，缺乏堅持專業判斷的穩定性。"
+    ],
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+  },
+  {
+    "title": "開源韌體coreboot 26.12支援AMD雙處理器伺服器及Ampere Arm處理器",
+    "summary": [
+      "coreboot發布26.12版本，新增對搭載兩顆AMD EPYC 9005系列（Turin）處理器伺服器的支援。",
+      "開發團隊已在AMD參考主機板上成功啟動RHEL作業系統，驗證了雙處理器環境的相容性。",
+      "該版本首度支援Ampere旗下的Altra及Altra Max Arm架構伺服器處理器，擴大硬體支援範圍。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181680"
+  },
+  {
+    "title": "GitHub Copilot在JetBrains IDE新增AI任務排程與輔助核准功能",
+    "summary": [
+      "GitHub Copilot更新JetBrains IDE整合功能，允許開發者透過Cron排程指定AI代理執行例行任務的時間。",
+      "正式推出AI輔助核准功能，由AI評估代理呼叫工具的風險等級。",
+      "該功能可自動核准低風險操作，提升開發流程的效率與安全性。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181679"
+  }
+]
