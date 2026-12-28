@@ -1,0 +1,38 @@
+[
+  {
+    "title": "川普警告共和黨：晶片出口管制法案恐引發對台攻擊",
+    "summary": [
+      "川普向國會共和黨人發出警告，稱新的晶片出口管制措施可能導致第三次世界大戰。",
+      "川普認為該法案將使美國對台灣的軍事攻擊變得「不可避免」。",
+      "此言論凸顯了晶片出口管制政策在地緣政治與軍事衝突風險上的嚴重後果。"
+    ],
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+  },
+  {
+    "title": "Google 為 Gemini 添加防護機制，防止其削弱加密技術",
+    "summary": [
+      "Google 宣布將為其 AI 模型 Gemini 增加安全防護欄（guardrails）。",
+      "主要目的是防止 AI 模型被用於削弱或破解加密技術。",
+      "此舉反映了科技公司在平衡 AI 能力與安全性之間的艱難決策。"
+    ],
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
+  {
+    "title": "Eclipse Adoptium 遭駭：CI/CD 憑證外洩，Temurin 下載連結被竄改",
+    "summary": [
+      "Eclipse Adoptium 專案的兩個 GitHub 自動化帳號出現異常活動，導致多項 CI/CD 憑證外洩。",
+      "攻擊者利用竊取的簽署金鑰，竄改了 Temurin 17 的下載資訊並進行重新簽署。",
+      "此資安事故影響廣泛應用於企業 Java 環境的開源 JDK 發行版 Eclipse Temurin。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181700"
+  },
+  {
+    "title": "Forescout 揭露 476 個釣魚網站，仿冒禮物卡頁面竊取 PIN 碼",
+    "summary": [
+      "資安公司 Forescout 揭露 476 個仿冒 Apple、Walmart 等零售商禮物卡查詢頁面的釣魚主機名稱。",
+      "攻擊者誘騙消費者輸入帳號密碼、禮物卡卡號及 PIN 碼，或進行加密貨幣付款。",
+      "研究指出這些詐騙基礎設施長期運作，並非僅限於年底節慶期間，且會持續更換品牌外觀。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181699"
+  }
+]
