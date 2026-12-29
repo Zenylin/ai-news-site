@@ -1,0 +1,34 @@
+[
+  {
+    "title": "AI 在 2027 年給工作者的禮物：更多待修補的安全漏洞",
+    "summary": [
+      "AI 尚未引發就業末日，但正在壓縮初級程式設計師的空間，同時創造出新的建設性工作機會。",
+      "隨著 AI 應用普及，對能防禦網路威脅的人員需求可能增加，安全漏洞修補成為重要工作領域。"
+    ],
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+  },
+  {
+    "title": "猜詞遊戲能否控制 AI？Perplexity 提供前沿模型評估新方法",
+    "summary": [
+      "Perplexity 提供了一種準確衡量前沿 AI 模型能力的機制，有助於對 AI 進行某種程度的控制或限速。",
+      "儘管該方法有效，但實際應用並非想像中簡單，AI 研究者與觀察者仍發現其中存在盲點。"
+    ],
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+  },
+  {
+    "title": "OpenSSH 10.7 發布：預設金鑰演算法改為 ECDSA P-384 並強化後量子安全",
+    "summary": [
+      "OpenSSH 10.7 版將 ssh-keygen 的預設金鑰演算法從 Ed25519 改為 ECDSA P-384，並優先採用混合式後量子簽章。",
+      "開發團隊指出傳統密碼演算法安全性面臨不確定性，計畫加快導入後量子密碼技術，並修補了影響 7.4 至 10.6 版的用戶端記憶體漏洞。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181758"
+  },
+  {
+    "title": "ChatGPT 新增功能：iPhone 上可直接開發與預覽 iOS App",
+    "summary": [
+      "OpenAI 推出 Codex Cloud 新功能，允許付費用戶在 iPhone 上透過 ChatGPT 直接開發 iOS App 並預覽成果，無需 Xcode。",
+      "目前若需建置、簽署及安裝原生 App，仍必須透過 Mac 電腦的 Xcode 完成。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181760"
+  }
+]
