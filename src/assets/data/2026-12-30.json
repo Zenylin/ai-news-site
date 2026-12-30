@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Meta AI 首席長官私下揭露與公開敘事截然不同的 AI 現況",
+    "summary": [
+      "Meta 對外宣稱 AI 發展前景樂觀，但首席 AI 長官 Alexandr Wang 私下對內部員工描繪了較為嚴峻的現實圖景。",
+      "報導指出 Meta 在 AI 戰略上的公開行銷與內部實際面臨的挑戰存在顯著落差。"
+    ],
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  {
+    "title": "TechCrunch 盤點 2026 年度獨家報導：涵蓋資安、AI 與氣候科技",
+    "summary": [
+      "TechCrunch 編輯團隊回顧並精選了 2026 年最具影響力的獨家新聞報導。",
+      "選單涵蓋網路安全與國防、人工智慧、電動車與自動駕駛、風險投資以及氣候科技等多個關鍵領域。"
+    ],
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+  },
+  {
+    "title": "SOCRadar 報告：近半數銀行資安事件受供應商波及，五家業者牽涉 74 起",
+    "summary": [
+      "SOCRadar 統計 2026 年末全球 232 起銀行資安事件，其中 115 起與第三方供應商相關，占比接近一半。",
+      "僅有五家供應商就牽涉 74 起事件，顯示單一供應商遭入侵可能同時波及多家金融機構。",
+      "供應鏈安全已成為銀行資安防護中不可忽視的重大風險來源。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181802"
+  },
+  {
+    "title": "攻擊者利用 NemesIIS 漏洞部署 NukeRAT，研究人員發現 61 種建置版本",
+    "summary": [
+      "攻擊者利用 Microsoft IIS 漏洞 NemesIIS (CVE-2026-142748) 部署開源 C2 框架 NukeRAT。",
+      "ReversingLabs 分析 118 個相關檔案，歸納出 61 種不同建置版本，顯示該框架正被持續測試與修改。",
+      "NukeRAT 於 11 月在 GitHub 公開上架，相關攻擊活動自 8 月底至 12 月間持續觀察到。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181800"
+  }
+]
