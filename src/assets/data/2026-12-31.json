@@ -1,0 +1,38 @@
+[
+  {
+    "title": "如何關閉 Google Docs 中令人困擾的 Gemini AI 彈出視窗",
+    "summary": [
+      "Google Docs 近期頻繁出現「使用 Gemini 寫作」的 AI 功能彈出提示，引發使用者不滿。",
+      "文章提供具體步驟，指導使用者如何設定以關閉這些 AI 輔助功能的彈出視窗。",
+      "此調整旨在讓偏好傳統編輯體驗的使用者能恢復無干擾的文件編輯環境。"
+    ],
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+  },
+  {
+    "title": "Meta 首席 AI 官私下對 AI 前景持悲觀態度，與公開樂觀敘事背道而馳",
+    "summary": [
+      "Meta 在公開場合持續宣揚其 AI 發展的正面故事與樂觀前景。",
+      "然而，首席 AI 官 Alexandr Wang 在私下場合對 AI 現狀與挑戰描繪了較為嚴峻的畫面。",
+      "這種公私說法的不一致，揭示了大型科技公司在 AI 戰略溝通與內部現實之間的落差。"
+    ],
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  {
+    "title": "日本數位廳電子申請與檔案共享系統遭駭，恐致大量個資外洩",
+    "summary": [
+      "日本數位廳公告，其公眾服務入口網站 MyNaportal 的電子申請系統遭到未經授權存取。",
+      "政府解決方案服務（GSS）的檔案共享系統也同時遭到入侵，影響法人設立等一站式服務。",
+      "官方警告此次資安事件可能導致大量個人隱私資料外洩，正進行後續調查與處理。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181833"
+  },
+  {
+    "title": "國際刑警組織協調 48 國打擊網騙，查扣 1.42 億美元資產",
+    "summary": [
+      "國際刑警組織（INTERPOL）公布「HAECHI-VII」跨國執法行動成果，該行動於 2026 年 7 月至 11 月間進行。",
+      "行動協調 48 個國家及地區執法機關，共同打擊利用網路進行的跨國金融犯罪與詐騙。",
+      "在 5 個月內確認 5,760 名嫌疑人身分，並成功查扣總值約 1.42 億美元的涉案資產。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181832"
+  }
+]
