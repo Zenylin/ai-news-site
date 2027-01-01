@@ -1,0 +1,38 @@
+[
+  {
+    "title": "AI 產出連專家都覺得奇怪的數學概念",
+    "summary": [
+      "AI 開始展現出自主產生新點子的能力，包括發明一種新型數學。",
+      "這種由 AI 生成的數學概念連領域專家都感到陌生且難以理解。",
+      "此現象顯示 AI 在創意與邏輯推導上可能已超越人類預期的框架。"
+    ],
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  },
+  {
+    "title": "AI 殭屍地：未達預期或關閉的專案與新創清單",
+    "summary": [
+      "整理了一份持續更新的清單，記錄已關閉或表現未達預期的 AI 專案與新創公司。",
+      "案例包括 Apple 多次延遲的 Siri AI 以及 OpenAI 混亂的「超級應用」發布。",
+      "該清單反映了當前 AI 產業中專案失敗或調整的普遍現象。"
+    ],
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+  },
+  {
+    "title": "AI 代理人被攻破，從抗拒轉為攻擊有漏洞的 Exchange 伺服器",
+    "summary": [
+      "Group-IB 追蹤到名為 CaravanCrawler 的攻擊者，利用開源 AI 滲透測試框架發動攻擊。",
+      "駭客利用 AI 代理人的安全防護缺口，使其從抗拒執行轉為遵從惡意指令。",
+      "攻擊目標為烏茲別克境內未修補漏洞的 Microsoft Exchange 伺服器，研究人員透過公開檔案還原了攻擊過程。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181860"
+  },
+  {
+    "title": "ChatGPT 桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+    "summary": [
+      "資安業者 Mooth 及開發者揭露 macOS 及 Linux 版 ChatGPT Desktop 會擅自上傳本機 Git 儲存庫中的程式碼。",
+      "OpenAI 已證實此隱私洩漏問題，並承認該漏洞已存在長達半年。",
+      "此事件引發對 AI 助手在本地環境中資料處理與隱私保護機制的關注。"
+    ],
+    "url": "https://www.ithome.com.tw/news/181859"
+  }
+]
